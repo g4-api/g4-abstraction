@@ -22,7 +22,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = ".git", ".git", "{E8CF8F42-6
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = ".github", ".github", "{04855F33-CD3A-482F-950C-0DF17555D3EE}"
 	ProjectSection(SolutionItems) = preProject
-		..\.github\workflows\release-pipline.yml = ..\.github\workflows\release-pipline.yml
+		..\.github\workflows\release-pipeline.yml = ..\.github\workflows\release-pipeline.yml
 	EndProjectSection
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClientApp", "ClientApp\ClientApp.csproj", "{0B97D54A-1903-4A8E-BAAA-8B157BAD652D}"
